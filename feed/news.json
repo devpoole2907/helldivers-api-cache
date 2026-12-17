@@ -8231,5 +8231,47 @@
     "type": 0,
     "tagIds": [],
     "message": "NEW MAJOR ORDER\n\nThree worlds are under attack from Automaton fleets demonstrating new combat capabilities. Saving all three planets from this callous assault will be impossible.\n\nHelldivers: secure BEKVAM III, MARFARK, or VERNEN WELLS. Through your actions, you must choose which planet to attempt to save. The tragic, unlawful loss of the remaining two must be accepted. Choose judiciously."
+  },
+  {
+    "id": 4017,
+    "published": 89321736,
+    "type": 0,
+    "tagIds": [],
+    "message": "THE 77TH VOLUNTEERS\n\nFreshly cleared of their neural implants, soldiers of the 77th Mobile Infantry Corps have requested to join the Helldivers on DUMA TYR. High Command has approved the request. The Ministry of Truth confirms the 77th's enthusiasm is entirely their own.\n\nHeavy SEAF Presence is now active on DUMA TYR."
+  },
+  {
+    "id": 4018,
+    "published": 89391147,
+    "type": 0,
+    "tagIds": [],
+    "message": "MAJOR ORDER WON\n\nIn a flawless execution of tactical brilliance, Helldivers achieved a double victory, shielding Emeria, saving citizens from bioprocessing, and earning the Eagle Napalm Airstrike and HOT DOG Stratagems for 48 hours.\n\nThough the enemy's momentum is stalled, surviving Automaton war fleets are regrouping for a final, desperate assault."
+  },
+  {
+    "id": 4019,
+    "published": 89391876,
+    "type": 0,
+    "tagIds": [],
+    "message": "NEW MAJOR ORDER\n\nThough Helldiver defenses crippled enemy logistics, surviving Automaton war fleets have gathered for a damaged, frantic assault against Emeria.\n\nHelldivers are ordered to both hold Emeria as an unyielding fortress of Liberty, and to complete 9,000,000 Missions on worlds unlawfully stolen by the socialist machine menace, to destroy the enemy armada and decisively end their biomass harvesting operations."
+  },
+  {
+    "id": 4020,
+    "published": 89479331,
+    "type": 0,
+    "tagIds": [],
+    "message": "FRONTLINE UPDATE\n\nCuria has been liberated. Fighting alongside the Helldivers, the 77th SEAF Mobile Infantry have severed the last Automaton supply line to Borea, leaving its collectivist units fully encircled.\n\nThe 77th know this predicament well, having once been encircled on Cyberstan before being rescued by Helldivers - though that encirclement was heroic, whereas this one is deserved."
+  },
+  {
+    "id": 4021,
+    "published": 89483313,
+    "type": 0,
+    "tagIds": [],
+    "message": "PRIORITY ALERT\n\nThe trapped Automaton garrison on Borea has launched a desperate breakout toward Emeria. Helldivers must hold New Aspiration City at all costs, or crush the garrison on Borea to end the assault at its source. The 77th SEAF Mobile Infantry stands ready to assist.\n\nAll security cameras in New Aspiration City remain fully operational, so every act of heroism will be recorded for posterity. And review."
+  },
+  {
+    "id": 4022,
+    "published": 89545537,
+    "type": 0,
+    "tagIds": [],
+    "message": "FRONTLINE UPDATE\n\nThe encircled Automaton garrison on Borea has been annihilated, ending the attempted breakout toward Emeria. Fighting side by side, Helldivers and the 77th SEAF Mobile Infantry closed the pocket - repaying the 77th's debt from Cyberstan in full.\n\nThough the Automaton offensive continues, High Command marks the liberation of Borea as a vital turning point in the campaign."
   }
 ]
