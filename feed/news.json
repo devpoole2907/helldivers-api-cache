@@ -8294,5 +8294,12 @@
     "type": 0,
     "tagIds": [],
     "message": "OBJECTIVE COMPLETE\n\nWith Armada supply convoys on Charon Prime crippled, the machines can no longer raid Super Earth's forward munitions depots in the sector. Ordnance now reaches Buzzard bays uninterrupted, and Buzzard Bombers are re-arming faster as a result. Analysts expect the Armada to restore its convoys in time, so Helldivers are encouraged to make the most of the window. The Mega Factories on Charbal-VII remain the priority."
+  },
+  {
+    "id": 4037,
+    "published": 90630048,
+    "type": 0,
+    "tagIds": [],
+    "message": "NEW MAJOR ORDER \n\nWith Super Earth controlling sector fleet production, full rollout of the Buzzard Bomber nears completion. \n\nHelldivers are ordered to liberate MATAR BAY or WASAT to secure critical payload reserves: MATAR BAY holds vital Napalm materials, while WASAT possesses enriched Uranium for Mini-Nuke munitions. Whichever stronghold is secured will determine the specialized Buzzard payload manufactured for the fleet."
   }
 ]
